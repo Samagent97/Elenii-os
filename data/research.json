@@ -1,0 +1,30 @@
+[
+  {
+    "id": "disability-data-gaps",
+    "title": "Disability data gaps in Nigeria",
+    "abstract": "A study on gaps in disability data collection and how better community evidence can improve policy, funding, and service design.",
+    "status": "Idea",
+    "venue": "African disability research conference"
+  },
+  {
+    "id": "digital-inclusion",
+    "title": "Digital inclusion among people with visual impairments",
+    "abstract": "Research on barriers to digital access, device availability, accessibility training, and inclusive education for visually impaired Nigerians.",
+    "status": "Outline",
+    "venue": "Inclusive education journal"
+  },
+  {
+    "id": "offline-ai",
+    "title": "Offline AI for accessibility",
+    "abstract": "Evaluation of offline-first AI assistance for navigation, reading, and learning in low-connectivity environments.",
+    "status": "Concept note",
+    "venue": "AI for Good / HCI venue"
+  },
+  {
+    "id": "entrepreneurship-independent-living",
+    "title": "Entrepreneurship and independent living for visually impaired people",
+    "abstract": "Explores entrepreneurship incubation as a pathway to confidence, income generation, and independent living.",
+    "status": "Idea",
+    "venue": "Social enterprise conference"
+  }
+]

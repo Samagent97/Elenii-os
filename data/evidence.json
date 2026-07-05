@@ -1,0 +1,9 @@
+[
+  { "id": "certificate", "title": "Project Elenii LTD Certificate", "type": "Certificate", "status": "Needed", "notes": "Upload or link official incorporation certificate." },
+  { "id": "grant-confirmation", "title": "Microsoft Founders Hub Confirmation", "type": "Grant confirmation", "status": "Available", "notes": "Store confirmation evidence for recognition claims." },
+  { "id": "partner-letter", "title": "DDQIC / Queen's University Letter", "type": "Partner letter", "status": "Requested", "notes": "Use precise language approved by contact." },
+  { "id": "pitch-deck", "title": "Elenii Shepherd Pitch Deck", "type": "Pitch deck", "status": "Available", "notes": "Keep latest PDF version." },
+  { "id": "budget", "title": "Pilot Budget", "type": "Budget", "status": "Draft", "notes": "Map budget to FID and WISE requirements." },
+  { "id": "photos", "title": "Outreach Photos", "type": "Photos", "status": "Collecting", "notes": "Confirm consent and captions before external use." },
+  { "id": "report", "title": "Impact and Research Notes", "type": "Report", "status": "Draft", "notes": "Support the 2,000+ reach claim with evidence." }
+]

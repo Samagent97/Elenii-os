@@ -1,0 +1,62 @@
+[
+  {
+    "id": "organization-summary",
+    "title": "Organization Summary",
+    "body": "Project Elenii LTD is a Nigerian social enterprise building inclusive technology, research, and entrepreneurship pathways for people with visual impairments. Its flagship venture, Elenii Shepherd, is an AI-powered accessibility ecosystem combining offline AI assistance, virtual support, wearable and IoT assistive technology, accessible learning, and institutional partnerships."
+  },
+  {
+    "id": "founder-bio",
+    "title": "Founder Bio",
+    "body": "Project Elenii is led by a founder focused on AI for good, disability inclusion, and practical assistive technology that can work in low-resource contexts. The founder brings lived institutional knowledge, product vision, and a growing network of accessibility, education, and impact mentors."
+  },
+  {
+    "id": "problem-statement",
+    "title": "Problem Statement",
+    "body": "People with visual impairments in Nigeria face persistent barriers to education, mobility, employment, digital access, and independent living. Many assistive technologies are expensive, internet-dependent, unavailable locally, or not designed around the realities of Nigerian learners and entrepreneurs."
+  },
+  {
+    "id": "solution-description",
+    "title": "Solution Description",
+    "body": "Elenii Shepherd provides an accessibility ecosystem that supports visually impaired people through offline AI guidance, virtual assistance, wearable and IoT-enabled support, accessible education, entrepreneurship incubation, and partner-led community engagement."
+  },
+  {
+    "id": "innovation",
+    "title": "Innovation",
+    "body": "The innovation is the combination of offline AI, human support, localized accessibility workflows, assistive hardware pathways, and entrepreneurship programming in one ecosystem built for affordability, inclusion, and institutional adoption."
+  },
+  {
+    "id": "theory-of-change",
+    "title": "Theory of Change",
+    "body": "If visually impaired people receive locally relevant assistive technology, inclusive learning support, mentorship, and entrepreneurship pathways, then they can increase mobility, confidence, access to education, employability, and independent living outcomes."
+  },
+  {
+    "id": "impact",
+    "title": "Impact",
+    "body": "Project Elenii has reached 2,000+ people with visual impairments through outreach, demonstrations, research, and engagement. The organization continues to build evidence through MVP testing, partnerships, and structured feedback."
+  },
+  {
+    "id": "gender-climate",
+    "title": "Gender and Climate",
+    "body": "Elenii OS tracks gender-inclusive design and climate-aware delivery. Project Elenii prioritizes access for women and girls with disabilities while exploring low-power, offline-first AI and durable assistive technology that can serve communities with unreliable connectivity."
+  },
+  {
+    "id": "business-model",
+    "title": "Business Model",
+    "body": "The business model combines grants, institutional partnerships, assistive technology pilots, training programs, service subscriptions, and future enterprise or government deployments while protecting affordability for visually impaired users."
+  },
+  {
+    "id": "team",
+    "title": "Team",
+    "body": "Project Elenii is building a multidisciplinary team across AI, accessibility, education, product development, community engagement, and impact measurement, supported by mentors and references from accessibility, education, media, and global impact networks."
+  },
+  {
+    "id": "partnerships",
+    "title": "Partnerships",
+    "body": "Key institutional relationships include DDQIC / Queen's University and contacts including Duncan Asamoah and Megan Sieroka. The wider network includes mentors and references such as Lori Samuels of Versant Media and Kevin Merges of Saddle River Day School."
+  },
+  {
+    "id": "risks",
+    "title": "Risks",
+    "body": "Key risks include overstating unverified metrics, treating mentors as implementation partners, hardware cost constraints, procurement delays, user safety considerations, and data privacy. Mitigation includes verified evidence, careful language, staged pilots, and partner review."
+  }
+]

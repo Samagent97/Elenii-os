@@ -1,0 +1,46 @@
+[
+  {
+    "id": "fid-stage-1",
+    "name": "FID Stage 1 Pilot",
+    "url": "https://www.fundforinnovation.org/",
+    "deadline": "2026-08-15",
+    "fundingAmount": "Pilot funding",
+    "eligibility": "Innovation pilots with strong development impact potential.",
+    "category": "Pilot funding",
+    "status": "Drafting",
+    "fitScore": 91
+  },
+  {
+    "id": "wise-prize",
+    "name": "WISE Prize for Education",
+    "url": "https://www.wise-qatar.org/",
+    "deadline": "2026-09-30",
+    "fundingAmount": "Prize funding",
+    "eligibility": "Education initiatives with scalable impact.",
+    "category": "Education",
+    "status": "Researching",
+    "fitScore": 86
+  },
+  {
+    "id": "access-to-success",
+    "name": "Access to Success Accelerator",
+    "url": "https://www.accesstosuccess.org/",
+    "deadline": "2026-07-28",
+    "fundingAmount": "Accelerator support",
+    "eligibility": "Accessibility and disability-focused ventures.",
+    "category": "Accelerator",
+    "status": "Active",
+    "fitScore": 94
+  },
+  {
+    "id": "moonshot-awards-2026",
+    "name": "Moonshot Awards 2026",
+    "url": "https://moonshotawards.org/",
+    "deadline": "2026-10-10",
+    "fundingAmount": "Award funding",
+    "eligibility": "Bold, high-impact technology and social innovation projects.",
+    "category": "Award",
+    "status": "Queued",
+    "fitScore": 82
+  }
+]

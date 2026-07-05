@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ddqic",
+    "name": "DDQIC / Queen's University",
+    "organization": "Queen's University",
+    "role": "Institutional innovation partner",
+    "relationshipType": "partner",
+    "notes": "Key institutional relationship for venture development and feedback.",
+    "lastContact": "2026-06-20",
+    "nextFollowUp": "2026-07-18"
+  },
+  {
+    "id": "duncan-asamoah",
+    "name": "Duncan Asamoah",
+    "organization": "DDQIC",
+    "role": "Program contact",
+    "relationshipType": "advisor",
+    "notes": "DDQIC contact. Keep language distinct from formal implementation partner unless confirmed.",
+    "lastContact": "2026-06-22",
+    "nextFollowUp": "2026-07-15"
+  },
+  {
+    "id": "megan-sieroka",
+    "name": "Megan Sieroka",
+    "organization": "DDQIC",
+    "role": "Program contact",
+    "relationshipType": "advisor",
+    "notes": "DDQIC contact for program guidance and institutional context.",
+    "lastContact": "2026-06-22",
+    "nextFollowUp": "2026-07-15"
+  },
+  {
+    "id": "lori-samuels",
+    "name": "Lori Samuels",
+    "organization": "Versant Media",
+    "role": "Accessibility mentor and reference",
+    "relationshipType": "mentor",
+    "notes": "Former NBCUniversal accessibility leader. Describe as mentor/reference, not implementation partner.",
+    "lastContact": "2026-06-10",
+    "nextFollowUp": "2026-07-22"
+  },
+  {
+    "id": "kevin-merges",
+    "name": "Kevin Merges",
+    "organization": "Saddle River Day School",
+    "role": "Chief Global Impact Officer",
+    "relationshipType": "reference",
+    "notes": "Education and global impact reference.",
+    "lastContact": "2026-06-12",
+    "nextFollowUp": "2026-07-25"
+  },
+  {
+    "id": "inable-linda-wairegi",
+    "name": "Linda Wairegi",
+    "organization": "inABLE",
+    "role": "AT Village contact",
+    "relationshipType": "partner",
+    "notes": "inABLE AT Village selection and accessibility ecosystem relationship.",
+    "lastContact": "2026-06-18",
+    "nextFollowUp": "2026-07-20"
+  }
+]

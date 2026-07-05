@@ -1,0 +1,7 @@
+[
+  { "id": "reach", "label": "People with visual impairments reached", "value": "2,000+", "status": "verified" },
+  { "id": "states", "label": "States reached", "value": "To verify", "status": "needs verification" },
+  { "id": "outreach", "label": "Outreach activities", "value": "Multiple demonstrations and engagements", "status": "verified narrative" },
+  { "id": "partnerships", "label": "Partnerships", "value": "DDQIC / Queen's University and inABLE relationship", "status": "verify before external use" },
+  { "id": "mvp-testing", "label": "MVP testing", "value": "Active testing and user feedback collection", "status": "in progress" }
+]
